@@ -1,6 +1,46 @@
 Change log
 -----------
 
+# v9.4.0+rev1
+## (2026-12-15)
+
+
+<details>
+<summary> Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.44.11
+> ### (2026-12-07)
+> 
+> * Update js-yaml to v5 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.10
+> ### (2026-12-03)
+> 
+> * Update @balena/contrato to ^0.18.5 [guille-vega]
+> 
+> ## balena-yocto-scripts-1.44.9
+> ### (2026-12-02)
+> 
+> * Update balena-io/balena-cli to v25.3.1 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.8
+> ### (2026-12-02)
+> 
+> * Update fs-extra to v11 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.7
+> ### (2026-12-02)
+> 
+> * Update balena-io/balena-cli to v25.2.46 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.6
+> ### (Invalid date)
+> 
+> * Update @balena/contrato to ^0.18.0 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.4.0
 ## (2026-12-15)
 

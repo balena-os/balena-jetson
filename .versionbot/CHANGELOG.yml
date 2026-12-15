@@ -1,4 +1,98 @@
 - commits:
+    - subject: Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741
+      hash: 171993a6374bd015b977732165cad1a3ec33a199
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741
+        changelog-entry: Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update js-yaml to v5
+              hash: fd2d110ec81fefa5c2f1dbe1bdaacd68c2bd4f8b
+              body: |
+                Update js-yaml from 3.15.2 to 5.5.0
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.11
+          title: ""
+          date: 2026-12-07T21:05:33.696Z
+        - commits:
+            - subject: Update @balena/contrato to ^0.18.5
+              hash: 7f4b8075e9b57b7228d4b4eaafc8c33371550c9e
+              body: |
+                Includes the 0.18.4 fix allowing slugs to start with a digit.
+
+                This fixes the Build OS Contract step.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                signed-off-by: guille-vega <guillermo.vega@balena.io>
+              author: guille-vega
+              nested: []
+          version: balena-yocto-scripts-1.44.10
+          title: ""
+          date: 2026-12-03T08:07:20.276Z
+        - commits:
+            - subject: Update balena-io/balena-cli to v25.3.1
+              hash: 45403713036bf79b39268a32447977be85058131
+              body: |
+                Update balena-io/balena-cli from 25.2.46 to 25.3.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.9
+          title: ""
+          date: 2026-12-02T09:31:41.886Z
+        - commits:
+            - subject: Update fs-extra to v11
+              hash: 2bc67b490800f820bf296ad4e9dda314b325e569
+              body: |
+                Update fs-extra from 10.1.0 to 11.4.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.8
+          title: ""
+          date: 2026-12-02T05:40:02.756Z
+        - commits:
+            - subject: Update balena-io/balena-cli to v25.2.46
+              hash: ad359d73e600869ee83a97308b7f4abd3b2ae829
+              body: |
+                Update balena-io/balena-cli from 25.2.44 to 25.2.46
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.7
+          title: ""
+          date: 2026-12-02T01:49:50.107Z
+        - commits:
+            - subject: Update @balena/contrato to ^0.18.0
+              hash: 5910876d512b9ac22f62424b8142a98288e46e4e
+              body: |
+                Update @balena/contrato from 0.6.5 to 0.18.3
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.6
+          title: ""
+          date: 2026-11-30T15:06:10.461Z
+  version: 9.4.0+rev1
+  title: ""
+  date: 2026-12-15T05:44:41.449Z
+- commits:
     - subject: Update layers/meta-balena to 79c9e8337f8b914cf89f6bdded29ad1a1f72278f
       hash: 784e3d691e392986182067b3ff876c743943396c
       body: Update layers/meta-balena
