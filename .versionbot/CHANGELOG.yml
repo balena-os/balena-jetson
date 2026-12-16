@@ -1,4 +1,60 @@
 - commits:
+    - subject: Update layers/meta-balena to 109eb330feafd3b0fd378210c059ce7a741b051b
+      hash: 74e51f200872ca6ae6c9120c0a1ac177076a6b52
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 109eb330feafd3b0fd378210c059ce7a741b051b
+        changelog-entry: Update layers/meta-balena to 109eb330feafd3b0fd378210c059ce7a741b051b
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "test/os: Adapt Beaglebone overlay test to new way of loading dtb
+                overlays"
+              hash: 9404505c72f5f9ff9c0023fd24f2180fd93b4813
+              body: >
+                Moving to Yocto Wrynose we update u-boot to version 2025 and by
+                doing so we drop
+
+                the u-boot cape manager patches which are unmaintained and
+                instead we rely on using
+
+                "fdt apply" over space separated dtbo entries added to an
+                "overlay_files" variable
+
+                declared in the /mnt/boot/extra_uEnv.txt file.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Florin Sarbu <florin@balena.io>
+                signed-off-by: Florin Sarbu <florin@balena.io>
+              author: Florin Sarbu
+              nested: []
+          version: meta-balena-9.4.2
+          title: ""
+          date: 2026-12-16T07:18:47.908Z
+        - commits:
+            - subject: "os-helpers-fs: Fix typo in luks_parts_postmount_assert"
+              hash: d58c4fffc6423873b3c01a0f196274715467381b
+              body: >
+                Right now the function defines _luks_part but later uses
+                _luks_parts.
+
+
+                This patch fixes the typo.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Michal Toman <michalt@balena.io>
+                signed-off-by: Michal Toman <michalt@balena.io>
+              author: Michal Toman
+              nested: []
+          version: meta-balena-9.4.1
+          title: ""
+          date: 2026-12-15T18:00:03.840Z
+  version: 9.4.2
+  title: ""
+  date: 2026-12-16T12:32:00.805Z
+- commits:
     - subject: Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741
       hash: 171993a6374bd015b977732165cad1a3ec33a199
       body: Update balena-yocto-scripts

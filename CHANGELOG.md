@@ -1,6 +1,26 @@
 Change log
 -----------
 
+# v9.4.2
+## (2026-12-16)
+
+
+<details>
+<summary> Update layers/meta-balena to 109eb330feafd3b0fd378210c059ce7a741b051b [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.2
+> ### (2026-12-16)
+> 
+> * test/os: Adapt Beaglebone overlay test to new way of loading dtb overlays [Florin Sarbu]
+> 
+> ## meta-balena-9.4.1
+> ### (2026-12-15)
+> 
+> * os-helpers-fs: Fix typo in luks_parts_postmount_assert [Michal Toman]
+> 
+
+</details>
+
 # v9.4.0+rev1
 ## (2026-12-15)
 
