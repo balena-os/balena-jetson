@@ -1,4 +1,171 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 39f8e18ebeb07aa7a8dbcaaa48bf3e3ae053c44e
+      hash: 5588793739e5bd534ce6db6e4bc8292ab02a4bb2
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 39f8e18ebeb07aa7a8dbcaaa48bf3e3ae053c44e
+        changelog-entry: Update balena-yocto-scripts to 39f8e18ebeb07aa7a8dbcaaa48bf3e3ae053c44e
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "balena-api: use the v7 API translation everywhere"
+              hash: c91bc08549c6af40334fb5c1d05beb887731b169
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "yocto-build-deploy: keep the draft hostapp behind the keep-draft
+                label"
+              hash: a6eccbaaca9c5fe825c5e39c1b82afdf386bb6c0
+              body: >
+                The cloud suite pins the device to the draft, so helios pulls
+                the hostapp
+
+                and the extension images from the registry. The cleanup job
+                deleted the
+
+                release right after the tests, which removed the only copy that
+                can
+
+                reproduce a failure.
+
+
+                Keep the draft when a suite fails and the pull request carries
+                the
+
+                keep-draft label, and report the kept release id. Every other
+                run deletes
+
+                the draft as before. The label must be set before the run that
+                fails,
+
+                because a re-run reuses the original event payload.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "yocto-build-deploy: update the ESR fleet tags only for final releases"
+              hash: 80dc8dcc7b9d0f9454b57406615ac70f73aa90e8
+              body: >
+                GitHub evaluates the string 'false' as true, so drafts from ESR
+                version
+
+                tags updated the fleet ESR tags. This update also occurred
+                before the
+
+                asset upload and the finalize step, which can fail.
+
+
+                Split the step and update the fleet tags last. Drafts keep their
+                release
+
+                tags, because users can finalize them later.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "yocto-build-deploy: fail the cloud suite without a hostapp release id"
+              hash: f627c98e48c855ac7201188540e6378f74d98067
+              body: >
+                The guard found only failed hostapp-deploy jobs. When the job
+                did not
+
+                run, the cloud suite skipped its extension cases and passed.
+                Check the
+
+                release id instead, because it is missing in both conditions.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "yocto-build-deploy: deploy a draft hostapp on pull requests"
+              hash: 781d4d6d9cc0685a68ac0ab88fddb49081e07ecd
+              body: >
+                The cloud suite needs a hostapp release for its extension cases.
+                No job
+
+                deployed one on a pull request, so the suite skipped these cases
+                and
+
+                passed. The tests do not use release assets, so omit them from
+                these
+
+                drafts. Deploy a draft only when the cloud suite runs, because
+                no other
+
+                job uses it.
+
+
+                Approved fork PRs run as pull_request_target and deploy a draft
+                too.
+
+                A fleet user can finalize a draft by hand, so delete each pull
+
+                request draft after the tests, unless the run finalizes it.
+              footer:
+                Change-type: minor
+                change-type: minor
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "yocto-build-deploy: detect ESR from the repo.yml marker"
+              hash: cb3f31e11b2be82d766d82d700e438ea3e95082e
+              body: >
+                Only a version tag identified an ESR build. Without that tag, a
+                deploy
+
+                from an ESR branch used the regular fleet. Use the esr.version
+                marker
+
+                that the ESR workflow writes to repo.yml. Keep the version tag
+                check
+
+                for the fleet ESR tags, so that other runs cannot change them.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "yocto-build-deploy: encrypt the hostapp composition artifact"
+              hash: 2ad45ae8c851e953293b03fef3c60a8d4c755f3b
+              body: >
+                For private device types the workflow encrypted every artifact
+                except
+
+                the composition and the OS contract. Use the action and
+                encryption rule
+
+                of the build job for both.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+          version: balena-yocto-scripts-1.45.0
+          title: ""
+          date: 2026-12-17T17:29:46.469Z
+  version: 9.4.2+rev1
+  title: ""
+  date: 2026-12-17T21:48:02.584Z
+- commits:
     - subject: Update layers/meta-balena to 109eb330feafd3b0fd378210c059ce7a741b051b
       hash: 74e51f200872ca6ae6c9120c0a1ac177076a6b52
       body: Update layers/meta-balena

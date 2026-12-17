@@ -1,6 +1,27 @@
 Change log
 -----------
 
+# v9.4.2+rev1
+## (2026-12-17)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 39f8e18ebeb07aa7a8dbcaaa48bf3e3ae053c44e [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.0
+> ### (2026-12-17)
+> 
+> * balena-api: use the v7 API translation everywhere [Alex Gonzalez]
+> * yocto-build-deploy: keep the draft hostapp behind the keep-draft label [Alex Gonzalez]
+> * yocto-build-deploy: update the ESR fleet tags only for final releases [Alex Gonzalez]
+> * yocto-build-deploy: fail the cloud suite without a hostapp release id [Alex Gonzalez]
+> * yocto-build-deploy: deploy a draft hostapp on pull requests [Alex Gonzalez]
+> * yocto-build-deploy: detect ESR from the repo.yml marker [Alex Gonzalez]
+> * yocto-build-deploy: encrypt the hostapp composition artifact [Alex Gonzalez]
+> 
+
+</details>
+
 # v9.4.2
 ## (2026-12-16)
 
