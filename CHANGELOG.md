@@ -1,6 +1,58 @@
 Change log
 -----------
 
+# v9.4.9
+## (2026-12-30)
+
+
+<details>
+<summary> Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.9
+> ### (Invalid date)
+> 
+> * tests/disk-watchdog: Disable test on device which does not include this component [Alexandru]
+> 
+> ## meta-balena-9.4.8
+> ### (2026-12-29)
+> 
+> * fix verification of KERNEL_CERT during flashing [Yann CARDAILLAC]
+> 
+> ## meta-balena-9.4.7
+> ### (2026-12-23)
+> 
+> * sanitize upgrade_available [Yann CARDAILLAC]
+> 
+> ## meta-balena-9.4.6
+> ### (2026-12-22)
+> 
+> * fix kirstone exposure to cve-2026-13595 [Yann CARDAILLAC]
+> 
+> ## meta-balena-9.4.5
+> ### (2026-12-21)
+> 
+> * tests: hup: join the previous release to a fleet [Alex Gonzalez]
+> * rollback-clear-bootcount: drop the unused parse-bootloader source [Alex Gonzalez]
+> * tests: anchor the rollback-health sed patterns in the smoke test [Alex Gonzalez]
+> * tests: assert the extra-firmware module loads [Alex Gonzalez]
+> * tests: os: connectivity: retry the interface lookup [Alex Gonzalez]
+> * tests: add hostapp extension tests to the cloud suite [Alex Gonzalez]
+> * tests: add extension hup tests from a previous release [Alex Gonzalez]
+> * tests: add extension hup tests [Alex Gonzalez]
+> 
+> ## meta-balena-9.4.4
+> ### (2026-12-18)
+> 
+> * conf/distro: Add udev-extraconf to BAD_RECOMMENDATIONS [Alexandru Costache]
+> 
+> ## meta-balena-9.4.3
+> ### (2026-12-16)
+> 
+> * Update balena-engine to mlkem768 version [Harald Fischer]
+> 
+
+</details>
+
 # v9.4.2+rev2
 ## (2026-12-18)
 
